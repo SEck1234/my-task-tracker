@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Pink Task Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>🌸 MY ORGANIZER</h2>
+
+        <a href="#" onclick="showPage('dashboard')">🏠 Dashboard</a>
+        <a href="#" onclick="showPage('tasks')">📝 My Tasks</a>
+        <a href="#" onclick="showPage('calendar')">📅 Calendar</a>
+        <a href="#" onclick="showPage('important')">⭐ Important</a>
+    </div>
+
+    <div class="main-content">
+
+        <!-- DASHBOARD -->
+        <section id="dashboard">
+            <h1>Welcome to My Organizer! 💗</h1>
+            <p>Let's get things done!</p>
+            <h2>Your personal planner 🌷</h2>
+            <p>Keep track of your assignments and daily tasks.</p>
+        </section>
+
+        <!-- TASKS -->
+        <section id="tasks" hidden>
+            <h1>My Tasks 📝</h1>
+
+            <div class="container">
+                <h2>Add a New Task</h2>
+
+                <input id="taskName" type="text"
+                    placeholder="Enter your task">
+
+                <input id="dueDate" type="date">
+
+                <label>
+                    <input id="importantTask" type="checkbox">
+                    Important ⭐
+                </label>
+
+                <button onclick="addTask()">Add Task</button>
+
+                <h2>My Assignments</h2>
+                <ul id="taskList"></ul>
+            </div>
+        </section>
+
+        <!-- CALENDAR -->
+        <section id="calendar" hidden>
+            <h1>My Calendar 🌸</h1>
+
+            <div class="container calendar-container">
+
+                <div class="calendar-header">
+                    <button onclick="changeMonth(-1)">❮</button>
+                    <h2 id="monthYear"></h2>
+                    <button onclick="changeMonth(1)">❯</button>
+                </div>
+
+                <div class="calendar-grid" id="calendarDays"></div>
+
+                <h3>Tasks for <span id="selectedDate"></span></h3>
+                <ul id="calendarTasks"></ul>
+
+            </div>
+        </section>
+
+        <!-- IMPORTANT TASKS -->
+        <section id="important" hidden>
+            <h1>Important Tasks ⭐</h1>
+            <div class="container">
+                <ul id="importantList"></ul>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

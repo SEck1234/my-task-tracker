@@ -1,0 +1,161 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    margin: 0;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background-color: #d96b9b;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding-top: 25px;
+    box-sizing: border-box;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 16px 20px;
+}
+
+.sidebar a:hover {
+    background-color: #c65386;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    margin-left: 220px;
+    padding: 35px;
+}
+
+h1 {
+    color: #c65386;
+}
+
+.container {
+    background: white;
+    max-width: 650px;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 25px;
+    box-shadow: 0 4px 15px #e8b5cc;
+}
+
+input {
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid #f0b6ce;
+    border-radius: 8px;
+}
+
+button {
+    background: #e783ac;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c65386;
+}
+
+/* TASKS */
+li {
+    background: #ffe4ef;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    list-style: none;
+}
+
+li button {
+    margin: 5px;
+}
+
+/* CALENDAR */
+.calendar-container {
+    max-width: 700px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.calendar-header h2 {
+    color: #c65386;
+    text-align: center;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 7px;
+    margin-top: 20px;
+}
+
+.calendar-grid button {
+    min-width: 0;
+    min-height: 65px;
+    padding: 5px;
+    background: #ffe4ef;
+    color: #8c4265;
+    border: 1px solid #f5c2d7;
+}
+
+.calendar-grid button:hover {
+    background: #f5b6d0;
+}
+
+.calendar-grid .weekday {
+    background: #d96b9b;
+    color: white;
+    cursor: default;
+    font-weight: bold;
+}
+
+.calendar-grid .empty-day {
+    visibility: hidden;
+}
+
+.calendar-grid .has-task {
+    background: #e783ac;
+    color: white;
+    border: 2px solid #c65386;
+}
+
+.calendar-grid .selected-day {
+    outline: 3px solid #a83e70;
+}
+
+.calendar-grid .today {
+    border: 2px solid #a83e70;
+}
+
+#calendarTasks {
+    padding: 0;
+}
+
+#selectedDate {
+    color: #c65386;
+}
+
+[hidden] {
+    display: none !important;
+}
